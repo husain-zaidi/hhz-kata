@@ -420,7 +420,7 @@ class Scratch
     }
 
 
-    static void Main()
+    static void Main1()
     {
         // Console.WriteLine("The quick brown fox jumps over the lazy dog.");
         // int[] arr = { 15, 2, 4, 8, 9, 5, 10, 23 };
